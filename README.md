@@ -1,1 +1,6 @@
 # UNP_PROJECT_CLASSIFICATION_CUSTOMER_CHURN_PREDICTION_USING_PYTHON
+I worked on this project in collaboration with UNP, where I developed a machine learning-based customer churn prediction model using the Iranian Customer Churn Dataset, containing 3,150 customer records and 13 attributes. I analyzed customer behavior across factors such as complaints, activity status, tariff plans, customer value, subscription length, and usage patterns to identify the key drivers of churn. The project involved data preprocessing, exploratory data analysis, correlation analysis, and the implementation of Logistic Regression, Decision Tree, and Random Forest classification models. I evaluated the models using Accuracy, Precision, Recall, and F1-Score across different configurations, with Random Forest achieving the best performance at 96.14% accuracy and an 87.57% F1-score. The analysis identified complaints and non-active status as major indicators of customer churn, demonstrating how machine learning can be applied to identify at-risk customers and support proactive customer retention strategies.
+
+PROJECT PDF FILE: https://drive.google.com/file/d/1k7n7ysEm9PXawR4AW487lcgFyJyEAnjJ/view?usp=sharing
+
+PROJECT COLAB LINK: https://drive.google.com/file/d/1k7n7ysEm9PXawR4AW487lcgFyJyEAnjJ/view?usp=sharing
