@@ -3,4 +3,4 @@ I worked on this project in collaboration with UNP, where I developed a machine 
 
 PROJECT PDF FILE: https://drive.google.com/file/d/1k7n7ysEm9PXawR4AW487lcgFyJyEAnjJ/view?usp=sharing
 
-PROJECT COLAB LINK: https://drive.google.com/file/d/1k7n7ysEm9PXawR4AW487lcgFyJyEAnjJ/view?usp=sharing
+PROJECT COLAB LINK: https://colab.research.google.com/drive/1jPH4YB_gnKGwFCooIY6l_RnjJ5L55h0s?usp=sharing
